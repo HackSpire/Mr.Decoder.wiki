@@ -55,7 +55,7 @@ xdg-open index.html # Linux
 We welcome contributions! Follow these steps to contribute:
 
 ```sh
-git fork https://github.com/your-github-username/Mr.Decoder.git
+git fork https://github.com/HackSpire/Mr.Decoder.git
 git checkout -b feature-xyz
 git commit -m "Added new encryption feature"
 git push origin feature-xyz
